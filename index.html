@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronograma Integral - Bloque 2 (15 Temas)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .holiday-row { background-color: #fff1f2; border-left: 4px solid #f43f5e; }
+        .sticky-header { position: sticky; top: 0; z-index: 10; }
+        .progress-bar { transition: width 1s ease-in-out; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <div class="max-w-6xl mx-auto px-4 py-12">
+        <!-- Encabezado Principal -->
+        <header class="text-center mb-10">
+            <div class="inline-block p-2 px-4 bg-blue-50 rounded-full text-blue-600 font-bold text-sm mb-4 tracking-widest uppercase">
+                Plan Académico 2026-2027
+            </div>
+            <h1 class="text-4xl font-extrabold text-slate-900 mb-4">Cronograma Detallado: Bloque 2</h1>
+            <p class="text-lg text-slate-600 max-w-2xl mx-auto">Organización de los 15 temas propuestos con una dedicación de 5 horas semanales (Lunes a Viernes).</p>
+        </header>
+
+        <!-- Tarjetas de Estadísticas Rápidas -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
+            <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200">
+                <div class="text-blue-500 mb-2"><i class="fas fa-book-open text-xl"></i></div>
+                <p class="text-xs text-slate-500 font-bold uppercase">Total Cursos</p>
+                <p class="text-2xl font-bold">15 Módulos</p>
+            </div>
+            <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200">
+                <div class="text-emerald-500 mb-2"><i class="fas fa-hourglass-half text-xl"></i></div>
+                <p class="text-xs text-slate-500 font-bold uppercase">Carga Horaria</p>
+                <p class="text-2xl font-bold">206 Horas</p>
+            </div>
+            <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200">
+                <div class="text-orange-500 mb-2"><i class="fas fa-calendar-day text-xl"></i></div>
+                <p class="text-xs text-slate-500 font-bold uppercase">Ritmo Semanal</p>
+                <p class="text-2xl font-bold">5 Horas</p>
+            </div>
+            <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200">
+                <div class="text-purple-500 mb-2"><i class="fas fa-flag-checkered text-xl"></i></div>
+                <p class="text-xs text-slate-500 font-bold uppercase">Finalización</p>
+                <p class="text-2xl font-bold">Ene 2027</p>
+            </div>
+        </div>
+
+        <!-- Tabla de Cronograma -->
+        <div class="bg-white rounded-2xl shadow-lg border border-slate-200 overflow-hidden mb-12">
+            <div class="bg-slate-900 text-white p-6 flex justify-between items-center">
+                <h2 class="text-xl font-bold">Distribución de Temas</h2>
+                <span class="text-slate-400 text-sm">Inicio: 16 de Marzo, 2026</span>
+            </div>
+            
+            <div class="overflow-x-auto">
+                <table class="w-full text-left">
+                    <thead>
+                        <tr class="bg-slate-50 text-slate-500 text-xs uppercase tracking-wider border-b border-slate-200">
+                            <th class="px-6 py-4 font-bold">N°</th>
+                            <th class="px-6 py-4 font-bold">Denominación del Curso</th>
+                            <th class="px-6 py-4 font-bold text-center">Horas</th>
+                            <th class="px-6 py-4 font-bold">Periodo Estimado</th>
+                            <th class="px-6 py-4 font-bold">Estado</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100">
+                        <!-- 1 -->
+                        <tr class="hover:bg-blue-50/30 transition-colors">
+                            <td class="px-6 py-4 text-sm font-bold text-slate-400">01</td>
+                            <td class="px-6 py-4 font-semibold text-slate-700">Curso de Bases del Sistema</td>
+                            <td class="px-6 py-4 text-center">8</td>
+                            <td class="px-6 py-4 text-sm">16 mar — 25 mar</td>
+                            <td class="px-6 py-4"><span class="px-2 py-1 bg-blue-100 text-blue-600 rounded text-xs font-bold uppercase">Fase 1</span></td>
+                        </tr>
+                        <!-- 2 PARTE A -->
+                        <tr class="hover:bg-blue-50/30 transition-colors">
+                            <td class="px-6 py-4 text-sm font-bold text-slate-400">02a</td>
+                            <td class="px-6 py-4 font-semibold text-slate-700">Curso de Planes de Estudios (Inicio)</td>
+                            <td class="px-6 py-4 text-center">2</td>
+                            <td class="px-6 py-4 text-sm">26 mar — 27 mar</td>
+                            <td class="px-6 py-4"><span class="px-2 py-1 bg-slate-100 text-slate-500 rounded text-xs font-bold uppercase">Pre-Receso</span></td>
+                        </tr>
+                        <!-- RECESO -->
+                        <tr class="holiday-row">
+                            <td colspan="5" class="px-6 py-3 text-sm font-bold text-rose-600 bg-rose-50/50">
+                                <i class="fas fa-calendar-times mr-2"></i> RECESO SEMANA SANTA (29 de Marzo al 05 de Abril, 2026)
+                            </td>
+                        </tr>
+                        <!-- 2 PARTE B -->
+                        <tr class="hover:bg-blue-50/30 transition-colors">
+                            <td class="px-6 py-4 text-sm font-bold text-slate-400">02b</td>
+                            <td class="px-6 py-4 font-semibold text-slate-700">Curso de Planes de Estudios (Final)</td>
+                            <td class="px-6 py-4 text-center">22</td>
+                            <td class="px-6 py-4 text-sm">06 abr — 05 may</td>
+                            <td class="px-6 py-4"><span class="px-2 py-1 bg-blue-100 text-blue-600 rounded text-xs font-bold uppercase">Fase 1</span></td>
+                        </tr>
+                        <!-- 3 -->
+                        <tr class="hover:bg-blue-50/30 transition-colors">
+                            <td class="px-6 py-4 text-sm font-bold text-slate-400">03</td>
+                            <td class="px-6 py-4 font-semibold text-slate-700">Curso de Admisiones</td>
+                            <td class="px-6 py-4 text-center">18</td>
+                            <td class="px-6 py-4 text-sm">06 may — 29 may</td>
+                            <td class="px-6 py-4"><span class="px-2 py-1 bg-blue-100 text-blue-600 rounded text-xs font-bold uppercase">Fase 1</span></td>
+                        </tr>
+                        <!-- 4 -->
+                        <tr class="hover:bg-blue-50/30 transition-colors">
+                            <td class="px-6 py-4 text-sm font-bold text-slate-400">04</td>
+                            <td class="px-6 py-4 font-semibold text-slate-700">Curso de Recursos Docentes</td>
+                            <td class="px-6 py-4 text-center">30</td>
+                            <td class="px-6 py-4 text-sm">01 jun — 10 jul</td>
+                            <td class="px-6 py-4"><span class="px-2 py-1 bg-indigo-100 text-indigo-600 rounded text-xs font-bold uppercase">Fase 2</span></td>
+                        </tr>
+                        <!-- 5 -->
+                        <tr class="hover:bg-blue-50/30 transition-colors">
+                            <td class="px-6 py-4 text-sm font-bold text-slate-400">05</td>
+                            <td class="px-6 py-4 font-semibold text-slate-700">Curso de Gestión Económica</td>
+                            <td class="px-6 py-4 text-center">30</td>
+                            <td class="px-6 py-4 text-sm">13 jul — 21 ago</td>
+                            <td class="px-6 py-4"><span class="px-2 py-1 bg-indigo-100 text-indigo-600 rounded text-xs font-bold uppercase">Fase 2</span></td>
+                        </tr>
+                        <!-- 6 -->
+                        <tr class="hover:bg-blue-50/30 transition-colors">
+                            <td class="px-6 py-4 text-sm font-bold text-slate-400">06</td>
+                            <td class="px-6 py-4 font-semibold text-slate-700">Curso de Expedientes - Historia Académica</td>
+                            <td class="px-6 py-4 text-center">20</td>
+                            <td class="px-6 py-4 text-sm">24 ago — 18 sep</td>
+                            <td class="px-6 py-4"><span class="px-2 py-1 bg-indigo-100 text-indigo-600 rounded text-xs font-bold uppercase">Fase 2</span></td>
+                        </tr>
+                        <!-- 7 -->
+                        <tr class="hover:bg-blue-50/30 transition-colors">
+                            <td class="px-6 py-4 text-sm font-bold text-slate-400">07</td>
+                            <td class="px-6 py-4 font-semibold text-slate-700">Curso de Matrícula</td>
+                            <td class="px-6 py-4 text-center">14</td>
+                            <td class="px-6 py-4 text-sm">21 sep — 08 oct</td>
+                            <td class="px-6 py-4"><span class="px-2 py-1 bg-emerald-100 text-emerald-600 rounded text-xs font-bold uppercase">Fase 3</span></td>
+                        </tr>
+                        <!-- 8 -->
+                        <tr class="hover:bg-blue-50/30 transition-colors">
+                            <td class="px-6 py-4 text-sm font-bold text-slate-400">08</td>
+                            <td class="px-6 py-4 font-semibold text-slate-700">Curso de Actas</td>
+                            <td class="px-6 py-4 text-center">12</td>
+                            <td class="px-6 py-4 text-sm">09 oct — 26 oct</td>
+                            <td class="px-6 py-4"><span class="px-2 py-1 bg-emerald-100 text-emerald-600 rounded text-xs font-bold uppercase">Fase 3</span></td>
+                        </tr>
+                        <!-- 9 -->
+                        <tr class="hover:bg-blue-50/30 transition-colors">
+                            <td class="px-6 py-4 text-sm font-bold text-slate-400">09</td>
+                            <td class="px-6 py-4 font-semibold text-slate-700">Curso de Normativa parametrizable</td>
+                            <td class="px-6 py-4 text-center">8</td>
+                            <td class="px-6 py-4 text-sm">27 oct — 05 nov</td>
+                            <td class="px-6 py-4"><span class="px-2 py-1 bg-emerald-100 text-emerald-600 rounded text-xs font-bold uppercase">Fase 3</span></td>
+                        </tr>
+                        <!-- 10 -->
+                        <tr class="hover:bg-blue-50/30 transition-colors">
+                            <td class="px-6 py-4 text-sm font-bold text-slate-400">10</td>
+                            <td class="px-6 py-4 font-semibold text-slate-700">Curso de Cursos cortos</td>
+                            <td class="px-6 py-4 text-center">10</td>
+                            <td class="px-6 py-4 text-sm">06 nov — 19 nov</td>
+                            <td class="px-6 py-4"><span class="px-2 py-1 bg-amber-100 text-amber-600 rounded text-xs font-bold uppercase">Fase 4</span></td>
+                        </tr>
+                        <!-- 11 -->
+                        <tr class="hover:bg-blue-50/30 transition-colors">
+                            <td class="px-6 py-4 text-sm font-bold text-slate-400">11</td>
+                            <td class="px-6 py-4 font-semibold text-slate-700">Curso de Estudios propios</td>
+                            <td class="px-6 py-4 text-center">10</td>
+                            <td class="px-6 py-4 text-sm">20 nov — 03 dic</td>
+                            <td class="px-6 py-4"><span class="px-2 py-1 bg-amber-100 text-amber-600 rounded text-xs font-bold uppercase">Fase 4</span></td>
+                        </tr>
+                        <!-- 12 -->
+                        <tr class="hover:bg-blue-50/30 transition-colors">
+                            <td class="px-6 py-4 text-sm font-bold text-slate-400">12</td>
+                            <td class="px-6 py-4 font-semibold text-slate-700">Curso de Portal de servicios</td>
+                            <td class="px-6 py-4 text-center">6</td>
+                            <td class="px-6 py-4 text-sm">04 dic — 11 dic</td>
+                            <td class="px-6 py-4"><span class="px-2 py-1 bg-amber-100 text-amber-600 rounded text-xs font-bold uppercase">Fase 4</span></td>
+                        </tr>
+                        <!-- 13 -->
+                        <tr class="hover:bg-blue-50/30 transition-colors">
+                            <td class="px-6 py-4 text-sm font-bold text-slate-400">13</td>
+                            <td class="px-6 py-4 font-semibold text-slate-700">Curso de Egresados</td>
+                            <td class="px-6 py-4 text-center">6</td>
+                            <td class="px-6 py-4 text-sm">14 dic — 21 dic</td>
+                            <td class="px-6 py-4"><span class="px-2 py-1 bg-amber-100 text-amber-600 rounded text-xs font-bold uppercase">Fase 4</span></td>
+                        </tr>
+                        <!-- 14 -->
+                        <tr class="hover:bg-blue-50/30 transition-colors">
+                            <td class="px-6 py-4 text-sm font-bold text-slate-400">14</td>
+                            <td class="px-6 py-4 font-semibold text-slate-700">Curso de Comunicados</td>
+                            <td class="px-6 py-4 text-center">4</td>
+                            <td class="px-6 py-4 text-sm">22 dic — 25 dic</td>
+                            <td class="px-6 py-4"><span class="px-2 py-1 bg-amber-100 text-amber-600 rounded text-xs font-bold uppercase">Fase 4</span></td>
+                        </tr>
+                        <!-- 15 -->
+                        <tr class="hover:bg-blue-50/30 transition-colors">
+                            <td class="px-6 py-4 text-sm font-bold text-slate-400">15</td>
+                            <td class="px-6 py-4 font-semibold text-slate-700">Curso de Integrador</td>
+                            <td class="px-6 py-4 text-center">6</td>
+                            <td class="px-6 py-4 text-sm">28 dic — 04 ene (2027)</td>
+                            <td class="px-6 py-4"><span class="px-2 py-1 bg-slate-900 text-white rounded text-xs font-bold uppercase">Cierre</span></td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr class="bg-slate-900 text-white font-bold">
+                            <td class="px-6 py-4" colspan="2">TOTAL HORAS BLOQUE 2</td>
+                            <td class="px-6 py-4 text-center text-xl">206</td>
+                            <td class="px-6 py-4" colspan="2">Finalización: 04 de Enero de 2027</td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </div>
+
+        <!-- Notas de la Planificación -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white p-8 rounded-2xl border border-slate-200 shadow-sm">
+                <h3 class="text-lg font-bold mb-4 flex items-center">
+                    <i class="fas fa-info-circle text-blue-500 mr-2"></i> Consideraciones del Plan
+                </h3>
+                <ul class="space-y-3 text-slate-600 text-sm">
+                    <li class="flex items-start">
+                        <span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-1.5 mr-3 flex-shrink-0"></span>
+                        Cálculo basado estrictamente en días hábiles (Lunes a Viernes).
+                    </li>
+                    <li class="flex items-start">
+                        <span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-1.5 mr-3 flex-shrink-0"></span>
+                        Se ha respetado el receso de Semana Santa 2026 (29 Mar - 05 Abr).
+                    </li>
+                    <li class="flex items-start">
+                        <span class="w-1.5 h-1.5 bg-blue-500 rounded-full mt-1.5 mr-3 flex-shrink-0"></span>
+                        Las fechas de diciembre asumen continuidad laboral excepto días feriados nacionales (no descontados para mantener simplicidad del cálculo de 5h/semanales).
+                    </li>
+                </ul>
+            </div>
+            <div class="bg-blue-600 p-8 rounded-2xl text-white shadow-lg">
+                <h3 class="text-lg font-bold mb-4">Meta de Cumplimiento</h3>
+                <p class="text-blue-100 text-sm mb-6">Para finales de Agosto de 2026, habrás completado el 62% del contenido total, abarcando los módulos de gestión más complejos.</p>
+                <div class="space-y-2">
+                    <div class="flex justify-between text-xs font-bold uppercase">
+                        <span>Progreso Proyectado (Agosto)</span>
+                        <span>128 / 206 Horas</span>
+                    </div>
+                    <div class="w-full bg-blue-800 rounded-full h-3">
+                        <div class="bg-white h-3 rounded-full shadow-inner" style="width: 62%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="mt-16 text-center text-slate-400 text-xs border-t pt-8">
+            Propuesta Técnica de Capacitación - Bloque 2 Académico. Todos los derechos reservados.
+        </footer>
+    </div>
+
+</body>
+</html>
